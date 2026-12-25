@@ -43,7 +43,7 @@ MAX_DRAFTS = 100
 _drafts: dict[str, tuple[float, str, dict[str, Any]]] = {}
 _drafts_lock = Lock()
 # Wikimedia User-Agent 정책에 맞춰 프로젝트 주소를 명시한다
-RESEARCH_USER_AGENT = "Wikify/1.0 (https://github.com/3-Way-Merge/wikify)"
+RESEARCH_USER_AGENT = "Wikify/1.0 (https://github.com/sjinie/wikify)"
 
 _URL_RE = re.compile(r"https?://[^\s<>\"']+", re.IGNORECASE)
 _UNSAFE_FILENAME_RE = re.compile(r'[\\/:*?"<>|\x00-\x1f\x7f]')
