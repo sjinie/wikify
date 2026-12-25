@@ -6,7 +6,7 @@
 
 ## 1. MVP 1 완료 시점의 상태 (2026-12-17, `v0.1.0` Pre-release)
 
-> `v0.1.0` 때의 기록입니다. M6부터 데스크톱은 Docker 없이 SQLite로만 동작합니다. 지금 버전은 [GitHub Releases](https://github.com/3-Way-Merge/wikify/releases)에서 봅니다.
+> `v0.1.0` 때의 기록입니다. M6부터 데스크톱은 Docker 없이 SQLite로만 동작합니다. 지금 버전은 [GitHub Releases](https://github.com/sjinie/wikify/releases)에서 봅니다.
 
 - **백엔드 코어 ([`backend/wiki/`](../backend/wiki/), [`backend/collector/`](../backend/collector/))**:
   - 불변 원문(`SourceVersion`)·위키(`WikiVersion`, `WikiCitation`) 이중 수정 차단, 동시 편집 `409` 낙관적 잠금, `ThreadPoolExecutor` + advisory lock 기반 `Job` 엔진 구현 완료.

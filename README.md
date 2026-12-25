@@ -71,7 +71,7 @@ flowchart LR
 
 ## 4. 데스크톱 앱 설치와 설정
 
-[GitHub Releases](https://github.com/3-Way-Merge/wikify/releases)에서 운영체제에 맞는 설치 파일을 받습니다. 미서명 빌드는 출처를 확인하고 파일의 SHA-256을 함께 배포한 `SHA256SUMS-*.txt`와 대조하세요.
+[GitHub Releases](https://github.com/sjinie/wikify/releases)에서 운영체제에 맞는 설치 파일을 받습니다. 미서명 빌드는 출처를 확인하고 파일의 SHA-256을 함께 배포한 `SHA256SUMS-*.txt`와 대조하세요.
 
 - **macOS**에서는 `.dmg`를 열고 Wikify를 응용 프로그램 폴더로 복사합니다.
 - **Windows**에서는 `.exe`를 실행합니다.
